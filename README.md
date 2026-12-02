@@ -35,11 +35,11 @@ main に push されるたびに GitHub Actions が描き直します（bot の�
 ## 今日の認知地図豆知識
 
 <!-- TRIVIA:START -->
-> **2026-12-01** の一言（26/37）
+> **2026-12-03** の一言（28/37）
 >
-> 飛行するコウモリの海馬では、3次元空間の特定の場所で発火する3D場所細胞が見られる。
+> ラットの海馬 CA1 には、自分ではなく他のラットの位置を表現する細胞もいる。
 >
-> — *Yartsev & Ulanovsky (2013) Science 340:367-372*
+> — *Danjo, Toyoizumi & Fujisawa (2018) Science 359:213-218*
 <!-- TRIVIA:END -->
 
 GitHub Actions が毎朝6時過ぎ（JST）にこの欄を書き換えます。ネタは [`trivia/facts.json`](trivia/facts.json) に入っていて、1日1件ずつ順番に表示されます。お気に入りの論文や小ネタがあれば、次の形式で追加してください。
