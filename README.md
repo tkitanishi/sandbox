@@ -35,11 +35,11 @@ main に push されるたびに GitHub Actions が描き直します（bot の�
 ## 今日の認知地図豆知識
 
 <!-- TRIVIA:START -->
-> **2026-12-14** の一言（2/37）
+> **2026-12-16** の一言（4/37）
 >
-> 慣れた経路を塞がれたラットは、放射状に並んだ新しい通路の中からゴールの方向を指す通路を最も多く選んだ。「近道」の古典的な実験。
+> O'Keefe と Nadel の著書『The Hippocampus as a Cognitive Map』が、海馬＝認知地図説を体系化した。
 >
-> — *Tolman, Ritchie & Kalish (1946) J Exp Psychol 36:13-24*
+> — *O'Keefe & Nadel (1978) Oxford Univ Press*
 <!-- TRIVIA:END -->
 
 GitHub Actions が毎朝6時過ぎ（JST）にこの欄を書き換えます。ネタは [`trivia/facts.json`](trivia/facts.json) に入っていて、1日1件ずつ順番に表示されます。お気に入りの論文や小ネタがあれば、次の形式で追加してください。
